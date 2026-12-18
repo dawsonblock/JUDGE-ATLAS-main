@@ -4,13 +4,6 @@ name: Alpha Release Proof (Self-Verifying)
 # Order is CRITICAL: tests → proofs → archive → archive validation → release gate
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'backend/**'
-      - 'frontend/**'
-      - '.github/workflows/alpha-release-proof.yml'
   workflow_dispatch:
 
 jobs:
